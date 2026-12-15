@@ -1,0 +1,116 @@
+; Pure Kotoba S-form Companion Ontology for cloud-itonami/app-itonami-cloud-itonami-isic-5610
+; Conforms to kotoba/oac/v1 S-form (zero EDN reader tags, Data != Authority).
+; Primary executable OSDK SSOT: osdk/ontology.mts + osdk/runtime.mts
+
+(ontology cloud.itonami.communityfoodserviceoperations.ontology
+  (:version 1)
+  (:schema-version "kotoba/oac/v1")
+  (:status :active-companion)
+  (:as-of "2026-12-15")
+  (:authority "cloud-itonami/app-itonami-cloud-itonami-isic-5610")
+  (:iri-base "https://itonami.cloud/ns/community-food-service-operations#")
+
+  (class :community-food-service-operations/FoodServiceOperator
+    (:extends [:kotoba/Resource])
+    (:implements [:community-food-service-operations/DomainGovernedArtifact])
+    (:primary-key :community-food-service-operations/operatorId)
+    (:required [:community-food-service-operations/operatorId :community-food-service-operations/displayName :community-food-service-operations/certificationLevel :community-food-service-operations/activeSince :community-food-service-operations/isActive :community-food-service-operations/missionId :community-food-service-operations/governorId])
+    (:invariant "The governor never dispatches hardware itself; :high and :safety-critical actions require human sign-off before execution.")
+    (:meaning "Governance gatekeeper"))
+
+  (class :community-food-service-operations/HygieneCertification
+    (:extends [:kotoba/Resource])
+    (:implements [:community-food-service-operations/DomainGovernedArtifact])
+    (:primary-key :community-food-service-operations/certificationId)
+    (:required [:community-food-service-operations/certificationId :community-food-service-operations/certificationType :community-food-service-operations/issuedAt :community-food-service-operations/expiresAt :community-food-service-operations/isCompliant :community-food-service-operations/operatorId])
+    (:invariant "All physical domain work is performed by robots under an actor that proposes actions; the governor gates but does not dispatch.")
+    (:meaning "Physical execution boundary"))
+
+  (class :community-food-service-operations/FoodPrepMission
+    (:extends [:kotoba/Resource])
+    (:implements [:community-food-service-operations/DomainGovernedArtifact])
+    (:primary-key :community-food-service-operations/missionId)
+    (:required [:community-food-service-operations/missionId :community-food-service-operations/missionType :community-food-service-operations/robotActorId :community-food-service-operations/startedAt :community-food-service-operations/completedAt :community-food-service-operations/isSafetyCritical :community-food-service-operations/deliveryId :community-food-service-operations/incidentId])
+    (:invariant "A certification must have a valid issuedAt and expiresAt; isCompliant must be false if expiresAt is in the past.")
+    (:meaning "Certification state machine"))
+
+  (class :community-food-service-operations/DeliveryMission
+    (:extends [:kotoba/Resource])
+    (:implements [:community-food-service-operations/DomainGovernedArtifact])
+    (:primary-key :community-food-service-operations/deliveryId)
+    (:required [:community-food-service-operations/deliveryId :community-food-service-operations/deliveryZone :community-food-service-operations/robotActorId :community-food-service-operations/dispatchedAt :community-food-service-operations/deliveredAt :community-food-service-operations/temperatureControlled])
+    (:invariant "An incident cannot be marked isResolved=true unless resolvedAt is set and is after reportedAt.")
+    (:meaning "Incident lifecycle constraint"))
+
+  (class :community-food-service-operations/IncidentReport
+    (:extends [:kotoba/Resource])
+    (:implements [:community-food-service-operations/DomainGovernedArtifact])
+    (:primary-key :community-food-service-operations/incidentId)
+    (:required [:community-food-service-operations/incidentId :community-food-service-operations/incidentType :community-food-service-operations/severity :community-food-service-operations/reportedAt :community-food-service-operations/resolvedAt :community-food-service-operations/isResolved])
+    (:invariant "If isSafetyCritical is true on a FoodPrepMission, no action may proceed without an approve-safety-critical-action record.")
+    (:meaning "Safety-critical action gate"))
+
+  (class :community-food-service-operations/FoodServiceGovernor
+    (:extends [:kotoba/Resource])
+    (:implements [:community-food-service-operations/DomainGovernedArtifact])
+    (:primary-key :community-food-service-operations/governorId)
+    (:required [:community-food-service-operations/governorId :community-food-service-operations/governorName :community-food-service-operations/governanceScope :community-food-service-operations/lastGateCheck :community-food-service-operations/isEnforcing])
+    (:invariant "Data != Authority; requires VALIDATE_ONLY before execution.")
+    (:meaning "An independent governance actor that gates proposed actions from the Food Service Advisor, enforcing safety-critical sign-off requirements."))
+
+  (relation :community-food-service-operations/operatorHoldsCertification
+    (:from :community-food-service-operations/FoodServiceOperator)
+    (:to :community-food-service-operations/HygieneCertification)
+    (:foreign-key :community-food-service-operations/operatorId))
+
+  (relation :community-food-service-operations/missionAssignedToOperator
+    (:from :community-food-service-operations/FoodPrepMission)
+    (:to :community-food-service-operations/FoodServiceOperator)
+    (:foreign-key :community-food-service-operations/missionId))
+
+  (relation :community-food-service-operations/deliveryLinkedToMission
+    (:from :community-food-service-operations/DeliveryMission)
+    (:to :community-food-service-operations/FoodPrepMission)
+    (:foreign-key :community-food-service-operations/deliveryId))
+
+  (relation :community-food-service-operations/incidentReportedOnMission
+    (:from :community-food-service-operations/IncidentReport)
+    (:to :community-food-service-operations/FoodPrepMission)
+    (:foreign-key :community-food-service-operations/incidentId))
+
+  (relation :community-food-service-operations/governorOverseesOperator
+    (:from :community-food-service-operations/FoodServiceGovernor)
+    (:to :community-food-service-operations/FoodServiceOperator)
+    (:foreign-key :community-food-service-operations/governorId))
+
+  (action :community-food-service-operations/issue-hygiene-certification
+    (:target :community-food-service-operations/HygieneCertification)
+    (:execution-protocol :validate-only-then-execute)
+    (:authority :none-data-only)
+    (:meaning "Issues a new hygiene certification for a food service operation, setting compliance status and expiration."))
+
+  (action :community-food-service-operations/dispatch-food-prep-mission
+    (:target :community-food-service-operations/FoodPrepMission)
+    (:execution-protocol :validate-only-then-execute)
+    (:authority :none-data-only)
+    (:meaning "Dispatches a robotics-assisted food preparation mission to a designated robot actor."))
+
+  (action :community-food-service-operations/approve-safety-critical-action
+    (:target :community-food-service-operations/FoodPrepMission)
+    (:execution-protocol :validate-only-then-execute)
+    (:authority :none-data-only)
+    (:meaning "Provides human sign-off for a safety-critical action within a food preparation mission."))
+
+  (action :community-food-service-operations/report-incident
+    (:target :community-food-service-operations/IncidentReport)
+    (:execution-protocol :validate-only-then-execute)
+    (:authority :none-data-only)
+    (:meaning "Creates a new incident report for a food safety or operational event."))
+
+  (action :community-food-service-operations/resolve-incident
+    (:target :community-food-service-operations/IncidentReport)
+    (:execution-protocol :validate-only-then-execute)
+    (:authority :none-data-only)
+    (:meaning "Marks an incident report as resolved and records the resolution timestamp."))
+
+)
