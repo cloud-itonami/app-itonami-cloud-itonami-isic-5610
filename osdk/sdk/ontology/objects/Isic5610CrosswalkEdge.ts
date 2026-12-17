@@ -1,7 +1,7 @@
 import type { PropertyDef as $PropertyDef } from '@osdk/client';
 import { $osdkMetadata } from '../../OntologyMetadata.js';
 import type { $ExpectedClientVersion } from '../../OntologyMetadata.js';
-import type { FoodServiceOperator } from './FoodServiceOperator.js';
+import type { Isic5610ConceptNode } from './Isic5610ConceptNode.js';
 import type {
   PropertyKeys as $PropertyKeys,
   ObjectTypeDefinition as $ObjectTypeDefinition,
@@ -15,44 +15,52 @@ import type {
   SingleLinkAccessor as $SingleLinkAccessor,
 } from '@osdk/client';
 
-export namespace HygieneCertification {
+export namespace Isic5610CrosswalkEdge {
   export type PropertyKeys =
-    | 'certificationId'
-    | 'certificationType'
+    | 'canonicalTargetId'
+    | 'conceptNodeId'
     | 'createdAt'
+    | 'crosswalkEdgeId'
     | 'egressPermitted'
     | 'executionMode'
-    | 'expiresAt'
     | 'governanceStatus'
-    | 'isCompliant'
-    | 'issuedAt'
-    | 'operatorId'
+    | 'mappingRelation'
+    | 'ontologyVerificationState'
+    | 'repositoryAnchorId'
+    | 'targetConceptCode'
+    | 'targetSchemeCode'
     | 'updatedAt'
     | 'validationDigest';
 
   export interface Links {
-    readonly operator: $SingleLinkAccessor<FoodServiceOperator>;
+    readonly sourceConcept: $SingleLinkAccessor<Isic5610ConceptNode>;
   }
 
   export interface Props {
     /**
      *   property status: active
      *
-     *   display name: 'CertificationId'
+     *   display name: 'CanonicalTargetId'
      */
-    readonly certificationId: $PropType['string'];
+    readonly canonicalTargetId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'CertificationType'
+     *   display name: 'ConceptNodeId'
      */
-    readonly certificationType: $PropType['string'] | undefined;
+    readonly conceptNodeId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
      *   display name: 'CreatedAt'
      */
     readonly createdAt: $PropType['timestamp'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'CrosswalkEdgeId'
+     */
+    readonly crosswalkEdgeId: $PropType['string'];
     /**
      *   property status: active
      *
@@ -68,33 +76,39 @@ export namespace HygieneCertification {
     /**
      *   property status: active
      *
-     *   display name: 'ExpiresAt'
-     */
-    readonly expiresAt: $PropType['timestamp'] | undefined;
-    /**
-     *   property status: active
-     *
      *   display name: 'GovernanceStatus'
      */
     readonly governanceStatus: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'IsCompliant'
+     *   display name: 'MappingRelation'
      */
-    readonly isCompliant: $PropType['boolean'] | undefined;
+    readonly mappingRelation: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'IssuedAt'
+     *   display name: 'OntologyVerificationState'
      */
-    readonly issuedAt: $PropType['timestamp'] | undefined;
+    readonly ontologyVerificationState: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'OperatorId'
+     *   display name: 'RepositoryAnchorId'
      */
-    readonly operatorId: $PropType['string'] | undefined;
+    readonly repositoryAnchorId: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'TargetConceptCode'
+     */
+    readonly targetConceptCode: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'TargetSchemeCode'
+     */
+    readonly targetSchemeCode: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -110,35 +124,35 @@ export namespace HygieneCertification {
   }
   export type StrictProps = Props;
 
-  export interface ObjectSet extends $ObjectSet<HygieneCertification, HygieneCertification.ObjectSet> {}
+  export interface ObjectSet extends $ObjectSet<Isic5610CrosswalkEdge, Isic5610CrosswalkEdge.ObjectSet> {}
 
   export type OsdkInstance<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof HygieneCertification.Props = keyof HygieneCertification.Props,
-  > = $Osdk.Instance<HygieneCertification, OPTIONS, K>;
+    K extends keyof Isic5610CrosswalkEdge.Props = keyof Isic5610CrosswalkEdge.Props,
+  > = $Osdk.Instance<Isic5610CrosswalkEdge, OPTIONS, K>;
 
   /** @deprecated use OsdkInstance */
   export type OsdkObject<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof HygieneCertification.Props = keyof HygieneCertification.Props,
+    K extends keyof Isic5610CrosswalkEdge.Props = keyof Isic5610CrosswalkEdge.Props,
   > = OsdkInstance<OPTIONS, K>;
 }
 
-export interface HygieneCertification extends $ObjectTypeDefinition {
+export interface Isic5610CrosswalkEdge extends $ObjectTypeDefinition {
   osdkMetadata: typeof $osdkMetadata;
   type: 'object';
-  apiName: 'HygieneCertification';
-  primaryKeyApiName: 'certificationId';
+  apiName: 'Isic5610CrosswalkEdge';
+  primaryKeyApiName: 'crosswalkEdgeId';
   primaryKeyType: 'string';
   __DefinitionMetadata?: {
-    objectSet: HygieneCertification.ObjectSet;
-    props: HygieneCertification.Props;
-    linksType: HygieneCertification.Links;
-    strictProps: HygieneCertification.StrictProps;
-    requiredProps: 'certificationId';
-    apiName: 'HygieneCertification';
-    description: 'A certification record verifying that a food service operation meets required hygiene standards.';
-    displayName: 'Hygiene Certification';
+    objectSet: Isic5610CrosswalkEdge.ObjectSet;
+    props: Isic5610CrosswalkEdge.Props;
+    linksType: Isic5610CrosswalkEdge.Links;
+    strictProps: Isic5610CrosswalkEdge.StrictProps;
+    requiredProps: 'crosswalkEdgeId';
+    apiName: 'Isic5610CrosswalkEdge';
+    description: 'Deterministic typed crosswalk link connecting ISIC-5610 concepts to external registries.';
+    displayName: 'ISIC-5610 Crosswalk Edge';
     icon: {
       type: 'blueprint';
       color: '#2D72D2';
@@ -146,36 +160,42 @@ export interface HygieneCertification extends $ObjectTypeDefinition {
     };
     implements: [];
     interfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     inverseInterfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     links: {
-      operator: $ObjectMetadata.Link<FoodServiceOperator, false>;
+      sourceConcept: $ObjectMetadata.Link<Isic5610ConceptNode, false>;
     };
     pluralDisplayName: '';
-    primaryKeyApiName: 'certificationId';
+    primaryKeyApiName: 'crosswalkEdgeId';
     primaryKeyType: 'string';
     properties: {
       /**
        *   property status: active
        *
-       *   display name: 'CertificationId'
+       *   display name: 'CanonicalTargetId'
        */
-      certificationId: $PropertyDef<'string', 'non-nullable', 'single'>;
+      canonicalTargetId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'CertificationType'
+       *   display name: 'ConceptNodeId'
        */
-      certificationType: $PropertyDef<'string', 'nullable', 'single'>;
+      conceptNodeId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
        *   display name: 'CreatedAt'
        */
       createdAt: $PropertyDef<'timestamp', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'CrosswalkEdgeId'
+       */
+      crosswalkEdgeId: $PropertyDef<'string', 'non-nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -191,33 +211,39 @@ export interface HygieneCertification extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'ExpiresAt'
-       */
-      expiresAt: $PropertyDef<'timestamp', 'nullable', 'single'>;
-      /**
-       *   property status: active
-       *
        *   display name: 'GovernanceStatus'
        */
       governanceStatus: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'IsCompliant'
+       *   display name: 'MappingRelation'
        */
-      isCompliant: $PropertyDef<'boolean', 'nullable', 'single'>;
+      mappingRelation: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'IssuedAt'
+       *   display name: 'OntologyVerificationState'
        */
-      issuedAt: $PropertyDef<'timestamp', 'nullable', 'single'>;
+      ontologyVerificationState: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'OperatorId'
+       *   display name: 'RepositoryAnchorId'
        */
-      operatorId: $PropertyDef<'string', 'nullable', 'single'>;
+      repositoryAnchorId: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'TargetConceptCode'
+       */
+      targetConceptCode: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'TargetSchemeCode'
+       */
+      targetSchemeCode: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -231,21 +257,21 @@ export interface HygieneCertification extends $ObjectTypeDefinition {
        */
       validationDigest: $PropertyDef<'string', 'nullable', 'single'>;
     };
-    rid: 'ri.HygieneCertification';
+    rid: 'ri.Isic5610CrosswalkEdge';
     status: 'ACTIVE';
-    titleProperty: 'certificationId';
+    titleProperty: 'crosswalkEdgeId';
     type: 'object';
     visibility: undefined;
   };
 }
 
-export const HygieneCertification = {
+export const Isic5610CrosswalkEdge = {
   type: 'object',
-  apiName: 'HygieneCertification',
+  apiName: 'Isic5610CrosswalkEdge',
   osdkMetadata: $osdkMetadata,
-  primaryKeyApiName: 'certificationId',
+  primaryKeyApiName: 'crosswalkEdgeId',
   primaryKeyType: 'string',
   internalDoNotUseMetadata: {
-    rid: 'ri.HygieneCertification',
+    rid: 'ri.Isic5610CrosswalkEdge',
   },
-} satisfies HygieneCertification & { internalDoNotUseMetadata: { rid: string } } as HygieneCertification;
+} satisfies Isic5610CrosswalkEdge & { internalDoNotUseMetadata: { rid: string } } as Isic5610CrosswalkEdge;

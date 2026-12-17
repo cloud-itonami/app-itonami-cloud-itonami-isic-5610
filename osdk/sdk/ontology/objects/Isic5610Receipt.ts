@@ -1,7 +1,7 @@
 import type { PropertyDef as $PropertyDef } from '@osdk/client';
 import { $osdkMetadata } from '../../OntologyMetadata.js';
 import type { $ExpectedClientVersion } from '../../OntologyMetadata.js';
-import type { FoodPrepMission } from './FoodPrepMission.js';
+import type { Isic5610SchemeEntry } from './Isic5610SchemeEntry.js';
 import type {
   PropertyKeys as $PropertyKeys,
   ObjectTypeDefinition as $ObjectTypeDefinition,
@@ -15,26 +15,34 @@ import type {
   SingleLinkAccessor as $SingleLinkAccessor,
 } from '@osdk/client';
 
-export namespace IncidentReport {
+export namespace Isic5610Receipt {
   export type PropertyKeys =
+    | 'canonicalTargetId'
     | 'createdAt'
     | 'egressPermitted'
     | 'executionMode'
     | 'governanceStatus'
-    | 'incidentId'
-    | 'incidentType'
-    | 'isResolved'
-    | 'reportedAt'
-    | 'resolvedAt'
-    | 'severity'
+    | 'ontologyVerificationState'
+    | 'receiptId'
+    | 'repositoryAnchorId'
+    | 'rootCid'
+    | 'schemeEntryId'
+    | 'storageBackend'
     | 'updatedAt'
-    | 'validationDigest';
+    | 'validationDigest'
+    | 'verifiedAt';
 
   export interface Links {
-    readonly incidents: FoodPrepMission.ObjectSet;
+    readonly schemeEntry: $SingleLinkAccessor<Isic5610SchemeEntry>;
   }
 
   export interface Props {
+    /**
+     *   property status: active
+     *
+     *   display name: 'CanonicalTargetId'
+     */
+    readonly canonicalTargetId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -62,39 +70,39 @@ export namespace IncidentReport {
     /**
      *   property status: active
      *
-     *   display name: 'IncidentId'
+     *   display name: 'OntologyVerificationState'
      */
-    readonly incidentId: $PropType['string'];
+    readonly ontologyVerificationState: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'IncidentType'
+     *   display name: 'ReceiptId'
      */
-    readonly incidentType: $PropType['string'] | undefined;
+    readonly receiptId: $PropType['string'];
     /**
      *   property status: active
      *
-     *   display name: 'IsResolved'
+     *   display name: 'RepositoryAnchorId'
      */
-    readonly isResolved: $PropType['boolean'] | undefined;
+    readonly repositoryAnchorId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'ReportedAt'
+     *   display name: 'RootCid'
      */
-    readonly reportedAt: $PropType['timestamp'] | undefined;
+    readonly rootCid: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'ResolvedAt'
+     *   display name: 'SchemeEntryId'
      */
-    readonly resolvedAt: $PropType['timestamp'] | undefined;
+    readonly schemeEntryId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'Severity'
+     *   display name: 'StorageBackend'
      */
-    readonly severity: $PropType['string'] | undefined;
+    readonly storageBackend: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -107,38 +115,44 @@ export namespace IncidentReport {
      *   display name: 'ValidationDigest'
      */
     readonly validationDigest: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'VerifiedAt'
+     */
+    readonly verifiedAt: $PropType['timestamp'] | undefined;
   }
   export type StrictProps = Props;
 
-  export interface ObjectSet extends $ObjectSet<IncidentReport, IncidentReport.ObjectSet> {}
+  export interface ObjectSet extends $ObjectSet<Isic5610Receipt, Isic5610Receipt.ObjectSet> {}
 
   export type OsdkInstance<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof IncidentReport.Props = keyof IncidentReport.Props,
-  > = $Osdk.Instance<IncidentReport, OPTIONS, K>;
+    K extends keyof Isic5610Receipt.Props = keyof Isic5610Receipt.Props,
+  > = $Osdk.Instance<Isic5610Receipt, OPTIONS, K>;
 
   /** @deprecated use OsdkInstance */
   export type OsdkObject<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof IncidentReport.Props = keyof IncidentReport.Props,
+    K extends keyof Isic5610Receipt.Props = keyof Isic5610Receipt.Props,
   > = OsdkInstance<OPTIONS, K>;
 }
 
-export interface IncidentReport extends $ObjectTypeDefinition {
+export interface Isic5610Receipt extends $ObjectTypeDefinition {
   osdkMetadata: typeof $osdkMetadata;
   type: 'object';
-  apiName: 'IncidentReport';
-  primaryKeyApiName: 'incidentId';
+  apiName: 'Isic5610Receipt';
+  primaryKeyApiName: 'receiptId';
   primaryKeyType: 'string';
   __DefinitionMetadata?: {
-    objectSet: IncidentReport.ObjectSet;
-    props: IncidentReport.Props;
-    linksType: IncidentReport.Links;
-    strictProps: IncidentReport.StrictProps;
-    requiredProps: 'incidentId';
-    apiName: 'IncidentReport';
-    description: 'A record of a food safety or operational incident requiring investigation and resolution.';
-    displayName: 'Incident Report';
+    objectSet: Isic5610Receipt.ObjectSet;
+    props: Isic5610Receipt.Props;
+    linksType: Isic5610Receipt.Links;
+    strictProps: Isic5610Receipt.StrictProps;
+    requiredProps: 'receiptId';
+    apiName: 'Isic5610Receipt';
+    description: 'Content-addressed CARv2 / B2 persistence receipt for ISIC-5610.';
+    displayName: 'ISIC-5610 Yataverse Receipt';
     icon: {
       type: 'blueprint';
       color: '#2D72D2';
@@ -146,18 +160,24 @@ export interface IncidentReport extends $ObjectTypeDefinition {
     };
     implements: [];
     interfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     inverseInterfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     links: {
-      incidents: $ObjectMetadata.Link<FoodPrepMission, true>;
+      schemeEntry: $ObjectMetadata.Link<Isic5610SchemeEntry, false>;
     };
     pluralDisplayName: '';
-    primaryKeyApiName: 'incidentId';
+    primaryKeyApiName: 'receiptId';
     primaryKeyType: 'string';
     properties: {
+      /**
+       *   property status: active
+       *
+       *   display name: 'CanonicalTargetId'
+       */
+      canonicalTargetId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -185,39 +205,39 @@ export interface IncidentReport extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'IncidentId'
+       *   display name: 'OntologyVerificationState'
        */
-      incidentId: $PropertyDef<'string', 'non-nullable', 'single'>;
+      ontologyVerificationState: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'IncidentType'
+       *   display name: 'ReceiptId'
        */
-      incidentType: $PropertyDef<'string', 'nullable', 'single'>;
+      receiptId: $PropertyDef<'string', 'non-nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'IsResolved'
+       *   display name: 'RepositoryAnchorId'
        */
-      isResolved: $PropertyDef<'boolean', 'nullable', 'single'>;
+      repositoryAnchorId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'ReportedAt'
+       *   display name: 'RootCid'
        */
-      reportedAt: $PropertyDef<'timestamp', 'nullable', 'single'>;
+      rootCid: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'ResolvedAt'
+       *   display name: 'SchemeEntryId'
        */
-      resolvedAt: $PropertyDef<'timestamp', 'nullable', 'single'>;
+      schemeEntryId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'Severity'
+       *   display name: 'StorageBackend'
        */
-      severity: $PropertyDef<'string', 'nullable', 'single'>;
+      storageBackend: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -230,22 +250,28 @@ export interface IncidentReport extends $ObjectTypeDefinition {
        *   display name: 'ValidationDigest'
        */
       validationDigest: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'VerifiedAt'
+       */
+      verifiedAt: $PropertyDef<'timestamp', 'nullable', 'single'>;
     };
-    rid: 'ri.IncidentReport';
+    rid: 'ri.Isic5610Receipt';
     status: 'ACTIVE';
-    titleProperty: 'incidentId';
+    titleProperty: 'receiptId';
     type: 'object';
     visibility: undefined;
   };
 }
 
-export const IncidentReport = {
+export const Isic5610Receipt = {
   type: 'object',
-  apiName: 'IncidentReport',
+  apiName: 'Isic5610Receipt',
   osdkMetadata: $osdkMetadata,
-  primaryKeyApiName: 'incidentId',
+  primaryKeyApiName: 'receiptId',
   primaryKeyType: 'string',
   internalDoNotUseMetadata: {
-    rid: 'ri.IncidentReport',
+    rid: 'ri.Isic5610Receipt',
   },
-} satisfies IncidentReport & { internalDoNotUseMetadata: { rid: string } } as IncidentReport;
+} satisfies Isic5610Receipt & { internalDoNotUseMetadata: { rid: string } } as Isic5610Receipt;
