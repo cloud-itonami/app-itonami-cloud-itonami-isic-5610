@@ -1,0 +1,1527 @@
+{
+ "schema": "food-primary-sources.v1",
+ "note": "Metadata only. Limits are per country, use and unit, as written in the source. They are not comparable and no common threshold follows from them.",
+ "items": [
+  {
+   "id": "jp-haccp-restaurant-detailed",
+   "topic": "hygiene",
+   "jurisdiction": "JP",
+   "publisher": "公益社団法人日本食品衛生協会",
+   "publisherKind": "industry-body",
+   "title": "HACCPの考え方を取り入れた衛生管理のための手引書（小規模な一般飲食店：詳細版）",
+   "officialUrl": "https://www.mhlw.go.jp/content/11130500/001190337.pdf",
+   "copyUrl": null,
+   "edition": "令和6年1月改訂",
+   "editionDate": "2024-01-15",
+   "legalForce": "official-guidance",
+   "terms": {
+    "status": "restricted",
+    "name": "著作権は公益社団法人日本食品衛生協会に帰属 (stated in the overview edition); MHLW hosts it and its PDL1.0 excludes third-party rights",
+    "url": "https://www.mhlw.go.jp/content/11130500/001198221.pdf"
+   },
+   "storage": "metadata-only",
+   "fetch": {
+    "url": "https://www.mhlw.go.jp/content/11130500/001190337.pdf",
+    "fetchedOn": "2026-12-25",
+    "httpStatus": 200,
+    "finalUrl": "https://www.mhlw.go.jp/content/11130500/001190337.pdf",
+    "contentType": "application/pdf",
+    "bytes": 2461539,
+    "sha256": "9d11e75a974c172e91148e2567bb3dede1af20b5b30e4e937d58d35f5750cd5b"
+   },
+   "limits": [],
+   "missing": []
+  },
+  {
+   "id": "jp-haccp-restaurant-overview",
+   "topic": "hygiene",
+   "jurisdiction": "JP",
+   "publisher": "公益社団法人日本食品衛生協会",
+   "publisherKind": "industry-body",
+   "title": "HACCPの考え方を取り入れた衛生管理のための手引書（小規模な一般飲食店：概要版）",
+   "officialUrl": "https://www.mhlw.go.jp/content/11130500/001198221.pdf",
+   "copyUrl": null,
+   "edition": "令和6年1月改訂",
+   "editionDate": "2024-01-15",
+   "legalForce": "official-guidance",
+   "terms": {
+    "status": "restricted",
+    "name": "本手引書の著作権は公益社団法人日本食品衛生協会に帰属します",
+    "url": "https://www.mhlw.go.jp/content/11130500/001198221.pdf"
+   },
+   "storage": "metadata-only",
+   "fetch": {
+    "url": "https://www.mhlw.go.jp/content/11130500/001198221.pdf",
+    "fetchedOn": "2026-12-25",
+    "httpStatus": 200,
+    "finalUrl": "https://www.mhlw.go.jp/content/11130500/001198221.pdf",
+    "contentType": "application/pdf",
+    "bytes": 1222932,
+    "sha256": "e7c4b2c8eb426c8403178dd5358aa4e4bf11dee81de3fa8641e71d7f2221e0c4"
+   },
+   "limits": [],
+   "missing": []
+  },
+  {
+   "id": "jp-haccp-guide-index",
+   "topic": "hygiene",
+   "jurisdiction": "JP",
+   "publisher": "厚生労働省",
+   "publisherKind": "ministry",
+   "title": "HACCPの考え方を取り入れた衛生管理のための手引書（一覧）",
+   "officialUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000179028_00003.html",
+   "copyUrl": null,
+   "edition": null,
+   "editionDate": null,
+   "legalForce": "index-page",
+   "terms": {
+    "status": "confirmed",
+    "name": "PDL1.0 (公共データ利用規約 第1.0版), attribution required",
+    "url": "https://www.mhlw.go.jp/chosakuken/"
+   },
+   "storage": "metadata-only",
+   "fetch": {
+    "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000179028_00003.html",
+    "fetchedOn": "2026-12-25",
+    "httpStatus": 200,
+    "finalUrl": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000179028_00003.html",
+    "contentType": "text/html",
+    "bytes": 132483,
+    "sha256": "c7045c51d03a9e9b1670d5d4dd460fd65bec98ad645dd5d1378a2b97f1da0a4f"
+   },
+   "limits": [],
+   "missing": [
+    {
+     "field": "edition",
+     "reason": "A list page; each guide has its own dates"
+    },
+    {
+     "field": "editionDate",
+     "reason": "A list page; each guide has its own dates"
+    }
+   ]
+  },
+  {
+   "id": "jp-mass-catering-manual",
+   "topic": "hygiene",
+   "jurisdiction": "JP",
+   "publisher": "厚生労働省",
+   "publisherKind": "ministry",
+   "title": "大量調理施設衛生管理マニュアル",
+   "officialUrl": "https://www.mhlw.go.jp/file/06-Seisakujouhou-11130500-Shokuhinanzenbu/0000168026.pdf",
+   "copyUrl": null,
+   "edition": "最終改正：平成29年6月16日付け生食発0616第1号",
+   "editionDate": "2017-06-16",
+   "legalForce": "administrative-notice",
+   "terms": {
+    "status": "confirmed",
+    "name": "PDL1.0 (公共データ利用規約 第1.0版), attribution required",
+    "url": "https://www.mhlw.go.jp/chosakuken/"
+   },
+   "storage": "metadata-only",
+   "fetch": {
+    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-11130500-Shokuhinanzenbu/0000168026.pdf",
+    "fetchedOn": "2026-12-25",
+    "httpStatus": 200,
+    "finalUrl": "https://www.mhlw.go.jp/file/06-Seisakujouhou-11130500-Shokuhinanzenbu/0000168026.pdf",
+    "contentType": "application/pdf",
+    "bytes": 627065,
+    "sha256": "f4ec64af732b6b205b23f7a061d0d933ea1f3101ca44825761ee1d2f0f2d58d3"
+   },
+   "limits": [],
+   "missing": [
+    {
+     "field": "currency",
+     "reason": "No page was found that says this is still the latest amendment"
+    }
+   ]
+  },
+  {
+   "id": "jp-dri-2025-report",
+   "topic": "nutrition",
+   "jurisdiction": "JP",
+   "publisher": "厚生労働省",
+   "publisherKind": "ministry",
+   "title": "「日本人の食事摂取基準（2025年版）」策定検討会報告書（食塩・飽和脂肪酸・食物繊維を含む）",
+   "officialUrl": "https://www.mhlw.go.jp/content/10904750/001316585.pdf",
+   "copyUrl": null,
+   "edition": "2025年版（正誤反映 令和7年3月25日）",
+   "editionDate": "2025-03-25",
+   "legalForce": "expert-report",
+   "terms": {
+    "status": "confirmed",
+    "name": "PDL1.0 (公共データ利用規約 第1.0版), attribution required",
+    "url": "https://www.mhlw.go.jp/chosakuken/"
+   },
+   "storage": "metadata-only",
+   "fetch": {
+    "url": "https://www.mhlw.go.jp/content/10904750/001316585.pdf",
+    "fetchedOn": "2026-12-25",
+    "httpStatus": 200,
+    "finalUrl": "https://www.mhlw.go.jp/content/10904750/001316585.pdf",
+    "contentType": "application/pdf",
+    "bytes": 6880620,
+    "sha256": "b921323b48153f0446f806f6cd236f3ae389ef4232d775120af725d7c7f60a29"
+   },
+   "limits": [],
+   "missing": []
+  },
+  {
+   "id": "jp-dri-2025-page",
+   "topic": "nutrition",
+   "jurisdiction": "JP",
+   "publisher": "厚生労働省",
+   "publisherKind": "ministry",
+   "title": "日本人の食事摂取基準（2025年版）策定検討会報告書 公表ページ・正誤表",
+   "officialUrl": "https://www.mhlw.go.jp/stf/newpage_44138.html",
+   "copyUrl": null,
+   "edition": "令和6年10月11日公表",
+   "editionDate": "2024-10-11",
+   "legalForce": "index-page",
+   "terms": {
+    "status": "confirmed",
+    "name": "PDL1.0 (公共データ利用規約 第1.0版), attribution required",
+    "url": "https://www.mhlw.go.jp/chosakuken/"
+   },
+   "storage": "metadata-only",
+   "fetch": {
+    "url": "https://www.mhlw.go.jp/stf/newpage_44138.html",
+    "fetchedOn": "2026-12-25",
+    "httpStatus": 200,
+    "finalUrl": "https://www.mhlw.go.jp/stf/newpage_44138.html",
+    "contentType": "text/html",
+    "bytes": 52474,
+    "sha256": "2bef2ef0bc422223fc9a0cade7908895272f47411b9cf2a1d10475f49d0bf73a"
+   },
+   "limits": [],
+   "missing": []
+  },
+  {
+   "id": "jp-label-standard",
+   "topic": "labelling",
+   "jurisdiction": "JP",
+   "publisher": "消費者庁",
+   "publisherKind": "ministry",
+   "title": "食品表示基準（平成27年内閣府令第10号）統合版",
+   "officialUrl": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_261001_03.pdf",
+   "copyUrl": null,
+   "edition": "令和8年10月1日内閣府令第89号による改正まで",
+   "editionDate": "2026-10-01",
+   "legalForce": "law",
+   "terms": {
+    "status": "confirmed",
+    "name": "PDL1.0 (公共データ利用規約 第1.0版), attribution required",
+    "url": "https://www.caa.go.jp/terms_of_use/"
+   },
+   "storage": "metadata-only",
+   "fetch": {
+    "url": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_261001_03.pdf",
+    "fetchedOn": "2026-12-25",
+    "httpStatus": 200,
+    "finalUrl": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_261001_03.pdf",
+    "contentType": "application/pdf",
+    "bytes": 1506340,
+    "sha256": "ad666118e86d5ad62b96c7d152e043efeb02c9cddf09248f2d03c9029d70395b"
+   },
+   "limits": [],
+   "missing": []
+  },
+  {
+   "id": "jp-label-notice-main",
+   "topic": "labelling",
+   "jurisdiction": "JP",
+   "publisher": "消費者庁",
+   "publisherKind": "ministry",
+   "title": "食品表示基準について（平成27年3月30日消食表第139号）本体",
+   "officialUrl": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms204_261223_02.pdf",
+   "copyUrl": null,
+   "edition": "第42次改正（令和8年12月23日消食表第1014号）",
+   "editionDate": "2026-12-23",
+   "legalForce": "administrative-notice",
+   "terms": {
+    "status": "confirmed",
+    "name": "PDL1.0 (公共データ利用規約 第1.0版), attribution required",
+    "url": "https://www.caa.go.jp/terms_of_use/"
+   },
+   "storage": "metadata-only",
+   "fetch": {
+    "url": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms204_261223_02.pdf",
+    "fetchedOn": "2026-12-25",
+    "httpStatus": 200,
+    "finalUrl": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms204_261223_02.pdf",
+    "contentType": "application/pdf",
+    "bytes": 349992,
+    "sha256": "5456368309aa3b52dd4d714110516970a7789e985444fcff2b2b84d9f3f112be"
+   },
+   "limits": [],
+   "missing": []
+  },
+  {
+   "id": "jp-label-notice-additives",
+   "topic": "labelling",
+   "jurisdiction": "JP",
+   "publisher": "消費者庁",
+   "publisherKind": "ministry",
+   "title": "食品表示基準について 別添 添加物関係（簡略名・類別名、一括名）",
+   "officialUrl": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms204_261223_03.pdf",
+   "copyUrl": null,
+   "edition": null,
+   "editionDate": null,
+   "legalForce": "administrative-notice",
+   "terms": {
+    "status": "confirmed",
+    "name": "PDL1.0 (公共データ利用規約 第1.0版), attribution required",
+    "url": "https://www.caa.go.jp/terms_of_use/"
+   },
+   "storage": "metadata-only",
+   "fetch": {
+    "url": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms204_261223_03.pdf",
+    "fetchedOn": "2026-12-25",
+    "httpStatus": 200,
+    "finalUrl": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms204_261223_03.pdf",
+    "contentType": "application/pdf",
+    "bytes": 687844,
+    "sha256": "0254f69a9973ea152998a26c4e7c3859d417c84c2596166c85f2b67b3260b58c"
+   },
+   "limits": [],
+   "missing": [
+    {
+     "field": "edition",
+     "reason": "The annex carries no amendment number; the index page marks it NEW with the 42nd amendment"
+    },
+    {
+     "field": "editionDate",
+     "reason": "Not stated in the annex"
+    }
+   ]
+  },
+  {
+   "id": "jp-label-notice-nutrition",
+   "topic": "labelling",
+   "jurisdiction": "JP",
+   "publisher": "消費者庁",
+   "publisherKind": "ministry",
+   "title": "食品表示基準について 別添 栄養成分等の分析方法等",
+   "officialUrl": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_250328_1015.pdf",
+   "copyUrl": null,
+   "edition": null,
+   "editionDate": null,
+   "legalForce": "administrative-notice",
+   "terms": {
+    "status": "confirmed",
+    "name": "PDL1.0 (公共データ利用規約 第1.0版), attribution required",
+    "url": "https://www.caa.go.jp/terms_of_use/"
+   },
+   "storage": "metadata-only",
+   "fetch": {
+    "url": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_250328_1015.pdf",
+    "fetchedOn": "2026-12-25",
+    "httpStatus": 200,
+    "finalUrl": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_250328_1015.pdf",
+    "contentType": "application/pdf",
+    "bytes": 1643566,
+    "sha256": "3b72106d5c26d3773e88774a0c1bfff9fb7e58a07990abb10a2c8af21381b957"
+   },
+   "limits": [],
+   "missing": [
+    {
+     "field": "edition",
+     "reason": "The annex carries no amendment number"
+    },
+    {
+     "field": "editionDate",
+     "reason": "Not stated in the annex"
+    }
+   ]
+  },
+  {
+   "id": "jp-label-notice-allergens",
+   "topic": "labelling",
+   "jurisdiction": "JP",
+   "publisher": "消費者庁",
+   "publisherKind": "ministry",
+   "title": "食品表示基準について 別添 アレルゲンを含む食品に関する表示",
+   "officialUrl": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_261001_07.pdf",
+   "copyUrl": null,
+   "edition": null,
+   "editionDate": null,
+   "legalForce": "administrative-notice",
+   "terms": {
+    "status": "confirmed",
+    "name": "PDL1.0 (公共データ利用規約 第1.0版), attribution required",
+    "url": "https://www.caa.go.jp/terms_of_use/"
+   },
+   "storage": "metadata-only",
+   "fetch": {
+    "url": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_261001_07.pdf",
+    "fetchedOn": "2026-12-25",
+    "httpStatus": 200,
+    "finalUrl": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_261001_07.pdf",
+    "contentType": "application/pdf",
+    "bytes": 2079945,
+    "sha256": "3d69ebe29158ab7e2fd296ef045a073b87a0b75a050d4260a826be7857b8ec22"
+   },
+   "limits": [],
+   "missing": [
+    {
+     "field": "edition",
+     "reason": "Its parts carry different amendment dates"
+    },
+    {
+     "field": "editionDate",
+     "reason": "Its parts carry different amendment dates"
+    }
+   ]
+  },
+  {
+   "id": "jp-label-qa-general",
+   "topic": "labelling",
+   "jurisdiction": "JP",
+   "publisher": "消費者庁",
+   "publisherKind": "ministry",
+   "title": "食品表示基準Q&A 第1章 総則",
+   "officialUrl": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_260401_17.pdf",
+   "copyUrl": null,
+   "edition": null,
+   "editionDate": null,
+   "legalForce": "official-guidance",
+   "terms": {
+    "status": "confirmed",
+    "name": "PDL1.0 (公共データ利用規約 第1.0版), attribution required",
+    "url": "https://www.caa.go.jp/terms_of_use/"
+   },
+   "storage": "metadata-only",
+   "fetch": {
+    "url": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_260401_17.pdf",
+    "fetchedOn": "2026-12-25",
+    "httpStatus": 200,
+    "finalUrl": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_260401_17.pdf",
+    "contentType": "application/pdf",
+    "bytes": 270766,
+    "sha256": "f55fcde3ab781e74353db3a2866bdca09a8e2eb75a141f67f51cf4eadb4387dc"
+   },
+   "limits": [],
+   "missing": [
+    {
+     "field": "edition",
+     "reason": "The chapter file carries no amendment number; the index page lists the 23rd amendment (2026-10-01) for the Q&A as a whole"
+    },
+    {
+     "field": "editionDate",
+     "reason": "Not stated in the chapter file"
+    }
+   ]
+  },
+  {
+   "id": "jp-label-qa-processed",
+   "topic": "labelling",
+   "jurisdiction": "JP",
+   "publisher": "消費者庁",
+   "publisherKind": "ministry",
+   "title": "食品表示基準Q&A 第2章 加工食品（原材料・加工助剤・栄養成分表示）",
+   "officialUrl": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_261001_12.pdf",
+   "copyUrl": null,
+   "edition": null,
+   "editionDate": null,
+   "legalForce": "official-guidance",
+   "terms": {
+    "status": "confirmed",
+    "name": "PDL1.0 (公共データ利用規約 第1.0版), attribution required",
+    "url": "https://www.caa.go.jp/terms_of_use/"
+   },
+   "storage": "metadata-only",
+   "fetch": {
+    "url": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_261001_12.pdf",
+    "fetchedOn": "2026-12-25",
+    "httpStatus": 200,
+    "finalUrl": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_261001_12.pdf",
+    "contentType": "application/pdf",
+    "bytes": 1137316,
+    "sha256": "d263268aab9c2de79d1efdf0aede4de608e66556273e7692d9cea24b81b18fff"
+   },
+   "limits": [],
+   "missing": [
+    {
+     "field": "edition",
+     "reason": "The chapter file carries no amendment number; the index page lists the 23rd amendment (2026-10-01) for the Q&A as a whole"
+    },
+    {
+     "field": "editionDate",
+     "reason": "Not stated in the chapter file"
+    }
+   ]
+  },
+  {
+   "id": "jp-label-qa-additives",
+   "topic": "labelling",
+   "jurisdiction": "JP",
+   "publisher": "消費者庁",
+   "publisherKind": "ministry",
+   "title": "食品表示基準Q&A 第4章 添加物",
+   "officialUrl": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_260401_20.pdf",
+   "copyUrl": null,
+   "edition": null,
+   "editionDate": null,
+   "legalForce": "official-guidance",
+   "terms": {
+    "status": "confirmed",
+    "name": "PDL1.0 (公共データ利用規約 第1.0版), attribution required",
+    "url": "https://www.caa.go.jp/terms_of_use/"
+   },
+   "storage": "metadata-only",
+   "fetch": {
+    "url": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_260401_20.pdf",
+    "fetchedOn": "2026-12-25",
+    "httpStatus": 200,
+    "finalUrl": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_260401_20.pdf",
+    "contentType": "application/pdf",
+    "bytes": 73634,
+    "sha256": "f346ce146911526c3947a1ee01dae97cfc12d1d1c338d303b79c3787148b2d49"
+   },
+   "limits": [],
+   "missing": [
+    {
+     "field": "edition",
+     "reason": "The chapter file carries no amendment number; the index page lists the 23rd amendment (2026-10-01) for the Q&A as a whole"
+    },
+    {
+     "field": "editionDate",
+     "reason": "Not stated in the chapter file"
+    }
+   ]
+  },
+  {
+   "id": "jp-label-no-additive-guideline",
+   "topic": "labelling",
+   "jurisdiction": "JP",
+   "publisher": "消費者庁",
+   "publisherKind": "ministry",
+   "title": "食品添加物の不使用表示に関するガイドライン",
+   "officialUrl": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_220330_25.pdf",
+   "copyUrl": null,
+   "edition": "令和4年3月30日",
+   "editionDate": "2022-03-30",
+   "legalForce": "official-guidance",
+   "terms": {
+    "status": "confirmed",
+    "name": "PDL1.0 (公共データ利用規約 第1.0版), attribution required",
+    "url": "https://www.caa.go.jp/terms_of_use/"
+   },
+   "storage": "metadata-only",
+   "fetch": {
+    "url": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_220330_25.pdf",
+    "fetchedOn": "2026-12-25",
+    "httpStatus": 200,
+    "finalUrl": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/assets/food_labeling_cms201_220330_25.pdf",
+    "contentType": "application/pdf",
+    "bytes": 287869,
+    "sha256": "99755bdb1ee1fbc65ce80cc48202f91c9d15b9f857a9fdd9b0b13261238f8e8e"
+   },
+   "limits": [],
+   "missing": []
+  },
+  {
+   "id": "jp-label-index",
+   "topic": "labelling",
+   "jurisdiction": "JP",
+   "publisher": "消費者庁",
+   "publisherKind": "ministry",
+   "title": "食品表示法等（法令及び一元化情報）",
+   "officialUrl": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/index.html",
+   "copyUrl": null,
+   "edition": null,
+   "editionDate": null,
+   "legalForce": "index-page",
+   "terms": {
+    "status": "confirmed",
+    "name": "PDL1.0 (公共データ利用規約 第1.0版), attribution required",
+    "url": "https://www.caa.go.jp/terms_of_use/"
+   },
+   "storage": "metadata-only",
+   "fetch": {
+    "url": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/index.html",
+    "fetchedOn": "2026-12-25",
+    "httpStatus": 200,
+    "finalUrl": "https://www.caa.go.jp/policies/policy/food_labeling/food_labeling_act/index.html",
+    "contentType": "text/html",
+    "bytes": 77331,
+    "sha256": "792a99d5043e7f60ed4bf10025a11f40fb58110322ae2eb8abe09062cf20ee6a"
+   },
+   "limits": [],
+   "missing": [
+    {
+     "field": "edition",
+     "reason": "A list page"
+    },
+    {
+     "field": "editionDate",
+     "reason": "A list page"
+    }
+   ]
+  },
+  {
+   "id": "be-frying-1988",
+   "topic": "frying-oil",
+   "jurisdiction": "BE",
+   "publisher": "Royaume de Belgique (Moniteur belge)",
+   "publisherKind": "legislator",
+   "title": "Arrêté royal du 22 janvier 1988 relatif à l'utilisation d'huiles et de graisses comestibles lors de la friture de denrées alimentaires",
+   "officialUrl": "https://www.ejustice.just.fgov.be/eli/arrete/1988/01/22/1988013015/justel",
+   "copyUrl": "https://faolex.fao.org/docs/pdf/bel27441.pdf",
+   "edition": "Version updated to 1999-12-23 (FAOLEX copy)",
+   "editionDate": "1999-12-23",
+   "legalForce": "law",
+   "terms": {
+    "status": "restricted",
+    "name": "Copying for study, research, teaching and non-commercial products only, FAO acknowledged",
+    "url": "https://www.fao.org/contact-us/terms/en/"
+   },
+   "storage": "metadata-only",
+   "fetch": {
+    "url": "https://faolex.fao.org/docs/pdf/bel27441.pdf",
+    "fetchedOn": "2026-12-25",
+    "httpStatus": 200,
+    "finalUrl": "https://faolex.fao.org/docs/pdf/bel27441.pdf",
+    "contentType": "application/pdf",
+    "bytes": 110089,
+    "sha256": "df63d49b24a2f246faff52e81c6722fe40d53c1af309f44223c0143428ff4826"
+   },
+   "limits": [
+    {
+     "country": "BE",
+     "use": "fats and oils used to prepare or make fried food",
+     "parameter": "polar-compounds",
+     "operator": "<=",
+     "value": 25,
+     "unit": "g/100 g",
+     "clause": "art. 1, 5°",
+     "legalForce": "law"
+    },
+    {
+     "country": "BE",
+     "use": "fats and oils used to prepare or make fried food",
+     "parameter": "dimer-and-polymer-triglycerides",
+     "operator": "<=",
+     "value": 10,
+     "unit": "g/100 g",
+     "clause": "art. 1, 4°",
+     "legalForce": "law"
+    },
+    {
+     "country": "BE",
+     "use": "fats and oils used to prepare or make fried food",
+     "parameter": "free-fatty-acids-as-oleic",
+     "operator": "<=",
+     "value": 2.5,
+     "unit": "g/100 g",
+     "clause": "art. 1, 3°",
+     "legalForce": "law"
+    },
+    {
+     "country": "BE",
+     "use": "fats and oils used to prepare or make fried food",
+     "parameter": "temperature",
+     "operator": "<=",
+     "value": 180,
+     "unit": "°C",
+     "clause": "art. 1, 2°",
+     "legalForce": "law"
+    },
+    {
+     "country": "BE",
+     "use": "fats and oils used to prepare or make fried food",
+     "parameter": "smoke-point",
+     "operator": ">=",
+     "value": 170,
+     "unit": "°C",
+     "clause": "art. 1, 7°",
+     "legalForce": "law"
+    }
+   ],
+   "missing": [
+    {
+     "field": "officialText",
+     "reason": "The official page answered a script with a robot check, not the text. The copy is from FAOLEX (FAO), not from the publisher"
+    },
+    {
+     "field": "currency",
+     "reason": "Whether it is still in force and unchanged after 1999-12-23 was not confirmed"
+    }
+   ]
+  },
+  {
+   "id": "fr-fats-2008",
+   "topic": "frying-oil",
+   "jurisdiction": "FR",
+   "publisher": "République française (Journal officiel)",
+   "publisherKind": "legislator",
+   "title": "Décret n° 2008-184 du 26 février 2008, graisses et huiles comestibles (NOR ECEC0766931D)",
+   "officialUrl": null,
+   "copyUrl": "https://faolex.fao.org/docs/pdf/fra85501.pdf",
+   "edition": "JO du 28 février 2008",
+   "editionDate": "2008-02-28",
+   "legalForce": "law",
+   "terms": {
+    "status": "restricted",
+    "name": "Copying for study, research, teaching and non-commercial products only, FAO acknowledged",
+    "url": "https://www.fao.org/contact-us/terms/en/"
+   },
+   "storage": "metadata-only",
+   "fetch": {
+    "url": "https://faolex.fao.org/docs/pdf/fra85501.pdf",
+    "fetchedOn": "2026-12-25",
+    "httpStatus": 200,
+    "finalUrl": "https://faolex.fao.org/docs/pdf/fra85501.pdf",
+    "contentType": "application/pdf",
+    "bytes": 81919,
+    "sha256": "2fc4775c8b1a2713a9015c9f3c9afcead54a374b3e67937f08eb1ae4ac1b0a28"
+   },
+   "limits": [
+    {
+     "country": "FR",
+     "use": "edible fats and oils for human consumption",
+     "parameter": "polar-compounds",
+     "operator": "<=",
+     "value": 25,
+     "unit": "%",
+     "clause": "art. 8",
+     "legalForce": "law"
+    },
+    {
+     "country": "FR",
+     "use": "edible fats and oils for human consumption",
+     "parameter": "polymer-triglycerides",
+     "operator": "<=",
+     "value": 14,
+     "unit": "%",
+     "clause": "art. 8",
+     "legalForce": "law"
+    }
+   ],
+   "missing": [
+    {
+     "field": "officialUrl",
+     "reason": "Legifrance answers 403 to a script, so the page address could not be confirmed. The copy is from FAOLEX (FAO), not from the publisher"
+    },
+    {
+     "field": "currency",
+     "reason": "Later amendments were not checked"
+    }
+   ]
+  },
+  {
+   "id": "es-heated-fats-1989",
+   "topic": "frying-oil",
+   "jurisdiction": "ES",
+   "publisher": "Agencia Estatal Boletín Oficial del Estado",
+   "publisherKind": "legislator",
+   "title": "Orden de 26 de enero de 1989, Norma de Calidad para los Aceites y Grasas Calentados (BOE-A-1989-2265)",
+   "officialUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1989-2265",
+   "copyUrl": null,
+   "edition": "Texto consolidado, última actualización 29/03/2013",
+   "editionDate": "2013-03-29",
+   "legalForce": "law",
+   "terms": {
+    "status": "confirmed",
+    "name": "BOE reuse conditions, commercial and non-commercial, source and link required",
+    "url": "https://www.boe.es/informacion/aviso_legal/index.php"
+   },
+   "storage": "metadata-only",
+   "fetch": {
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1989-2265",
+    "fetchedOn": "2026-12-25",
+    "httpStatus": 200,
+    "finalUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-1989-2265",
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 76461,
+    "sha256": "52e5f6abbcbf2a7682ea18effcd60f50ff9c122f7b8c72e98e32356fae13451a"
+   },
+   "limits": [
+    {
+     "country": "ES",
+     "use": "heated edible fats and oils used to make food",
+     "parameter": "polar-compounds",
+     "operator": "<",
+     "value": 25,
+     "unit": "%",
+     "clause": "art. 6.3",
+     "legalForce": "law"
+    }
+   ],
+   "missing": [
+    {
+     "field": "officialText",
+     "reason": "The consolidated text is informative and has no legal value; the gazette is the legal text"
+    }
+   ]
+  },
+  {
+   "id": "pt-frying-1995",
+   "topic": "frying-oil",
+   "jurisdiction": "PT",
+   "publisher": "República Portuguesa (Diário da República)",
+   "publisherKind": "legislator",
+   "title": "Portaria n.º 1135/95, de 15 de Setembro, gorduras e óleos na fritura",
+   "officialUrl": "https://files.dre.pt/1s/1995/09/214b00/58365837.pdf",
+   "copyUrl": null,
+   "edition": "DR n.º 214, I Série-B, 15-9-1995",
+   "editionDate": "1995-09-15",
+   "legalForce": "law",
+   "terms": {
+    "status": "unconfirmed",
+    "name": "No terms page was read",
+    "url": null
+   },
+   "storage": "metadata-only",
+   "fetch": {
+    "url": "https://files.dre.pt/1s/1995/09/214b00/58365837.pdf",
+    "fetchedOn": "2026-12-25",
+    "httpStatus": 200,
+    "finalUrl": "https://files.dre.pt/1s/1995/09/214b00/58365837.pdf",
+    "contentType": "application/pdf",
+    "bytes": 171880,
+    "sha256": "a4faf95d7584a67cc470097818ee630f5fd54403c2495f7c134fe16f99175ab2"
+   },
+   "limits": [
+    {
+     "country": "PT",
+     "use": "fats and oils used for frying food",
+     "parameter": "polar-compounds",
+     "operator": "<=",
+     "value": 25,
+     "unit": "%",
+     "clause": "n.º 1",
+     "legalForce": "law"
+    },
+    {
+     "country": "PT",
+     "use": "fats and oils used for frying food",
+     "parameter": "temperature",
+     "operator": "<=",
+     "value": 180,
+     "unit": "°C",
+     "clause": "n.º 2",
+     "legalForce": "law"
+    }
+   ],
+   "missing": [
+    {
+     "field": "terms",
+     "reason": "The gazette site needs JavaScript; no terms page could be read"
+    },
+    {
+     "field": "currency",
+     "reason": "Whether it is still in force was not confirmed"
+    }
+   ]
+  },
+  {
+   "id": "ch-plant-foods-vlph",
+   "topic": "frying-oil",
+   "jurisdiction": "CH",
+   "publisher": "Eidgenössisches Departement des Innern (Fedlex)",
+   "publisherKind": "legislator",
+   "title": "Verordnung des EDI über Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz (VLpH, SR 817.022.17)",
+   "officialUrl": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/181/20260101/de/html/fedlex-data-admin-ch-eli-cc-2017-181-20260101-de-html.html",
+   "copyUrl": null,
+   "edition": "Stand am 1. Januar 2026",
+   "editionDate": "2026-01-01",
+   "legalForce": "law",
+   "terms": {
+    "status": "unconfirmed",
+    "name": "No terms page was read",
+    "url": null
+   },
+   "storage": "metadata-only",
+   "fetch": {
+    "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/181/20260101/de/html/fedlex-data-admin-ch-eli-cc-2017-181-20260101-de-html.html",
+    "fetchedOn": "2026-12-25",
+    "httpStatus": 200,
+    "finalUrl": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/181/20260101/de/html/fedlex-data-admin-ch-eli-cc-2017-181-20260101-de-html.html",
+    "contentType": "text/html",
+    "bytes": 386846,
+    "sha256": "88c8f51f4322d74a14f9dcda7b0fa1d6340059416b91dd41abb6475b810de6ef"
+   },
+   "limits": [
+    {
+     "country": "CH",
+     "use": "edible fats and oils for frying",
+     "parameter": "polar-compounds",
+     "operator": "<=",
+     "value": 27,
+     "unit": "%",
+     "clause": "Art. 6 Abs. 4",
+     "legalForce": "law"
+    }
+   ],
+   "missing": [
+    {
+     "field": "terms",
+     "reason": "The Fedlex information pages need JavaScript; no terms text could be read"
+    }
+   ]
+  },
+  {
+   "id": "at-codex-b30",
+   "topic": "frying-oil",
+   "jurisdiction": "AT",
+   "publisher": "Österreichisches Lebensmittelbuch",
+   "publisherKind": "authority",
+   "title": "Codex-Kapitel B 30, 1.7 Frittierfette",
+   "officialUrl": "https://www.lebensmittelbuch.at/lebensmittelbuch/b-30-speisefette-speiseoele-streichfette-und-andere-fetterzeugnisse/1-speisefette-speiseoele-und-zubereitungen/1-7-frittierfette",
+   "copyUrl": null,
+   "edition": null,
+   "editionDate": null,
+   "legalForce": "official-guidance",
+   "terms": {
+    "status": "unconfirmed",
+    "name": "No terms page was read",
+    "url": null
+   },
+   "storage": "metadata-only",
+   "fetch": {
+    "url": "https://www.lebensmittelbuch.at/lebensmittelbuch/b-30-speisefette-speiseoele-streichfette-und-andere-fetterzeugnisse/1-speisefette-speiseoele-und-zubereitungen/1-7-frittierfette",
+    "fetchedOn": "2026-12-25",
+    "httpStatus": 200,
+    "finalUrl": "https://www.lebensmittelbuch.at/lebensmittelbuch/b-30-speisefette-speiseoele-streichfette-und-andere-fetterzeugnisse/1-speisefette-speiseoele-und-zubereitungen/1-7-frittierfette",
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 1047154,
+    "sha256": "0f364e7cc17bc267bfbbf12ccd28a7997ed0f6aa66fc578dd2c03e479a5136ce"
+   },
+   "limits": [
+    {
+     "country": "AT",
+     "use": "used frying fat, sign of change that has already happened",
+     "parameter": "polar-compounds",
+     "operator": "sign-at",
+     "value": 27,
+     "unit": "%",
+     "clause": "1.7.3",
+     "legalForce": "official-guidance"
+    },
+    {
+     "country": "AT",
+     "use": "used frying fat, sign of change that has already happened",
+     "parameter": "polymer-triglycerides",
+     "operator": "sign-above",
+     "value": 12,
+     "unit": "%",
+     "clause": "1.7.3",
+     "legalForce": "official-guidance"
+    },
+    {
+     "country": "AT",
+     "use": "unused frying fat",
+     "parameter": "acid-value",
+     "operator": "<",
+     "value": 0.4,
+     "unit": "as printed (Säurezahl, no unit)",
+     "clause": "1.7.2",
+     "legalForce": "official-guidance"
+    },
+    {
+     "country": "AT",
+     "use": "unused frying fat",
+     "parameter": "smoke-point",
+     "operator": ">",
+     "value": 205,
+     "unit": "°C",
+     "clause": "1.7.2",
+     "legalForce": "official-guidance"
+    },
+    {
+     "country": "AT",
+     "use": "frying fat in use",
+     "parameter": "temperature",
+     "operator": "<=",
+     "value": 180,
+     "unit": "°C",
+     "clause": "1.7.1 (grundsätzlich)",
+     "legalForce": "official-guidance"
+    }
+   ],
+   "missing": [
+    {
+     "field": "edition",
+     "reason": "The page gives no edition or amendment date"
+    },
+    {
+     "field": "editionDate",
+     "reason": "The page gives no edition or amendment date"
+    },
+    {
+     "field": "terms",
+     "reason": "No terms page was found on the site"
+    }
+   ]
+  },
+  {
+   "id": "de-dgf-frying-de",
+   "topic": "frying-oil",
+   "jurisdiction": "DE",
+   "publisher": "Deutsche Gesellschaft für Fettwissenschaft e.V. (DGF)",
+   "publisherKind": "learned-society",
+   "title": "Optimal Frittieren, Empfehlungen der DGF",
+   "officialUrl": "https://dgfett.de/wp-content/uploads/2025/03/frittierempfehlungen_dgf.pdf",
+   "copyUrl": null,
+   "edition": null,
+   "editionDate": null,
+   "legalForce": "society-recommendation",
+   "terms": {
+    "status": "unconfirmed",
+    "name": "No terms page was read",
+    "url": null
+   },
+   "storage": "metadata-only",
+   "fetch": {
+    "url": "https://dgfett.de/wp-content/uploads/2025/03/frittierempfehlungen_dgf.pdf",
+    "fetchedOn": "2026-12-25",
+    "httpStatus": 200,
+    "finalUrl": "https://dgfett.de/wp-content/uploads/2025/03/frittierempfehlungen_dgf.pdf",
+    "contentType": "application/pdf",
+    "bytes": 1062285,
+    "sha256": "f9f39eb804c603487792ed2c32bf130bb09a7fd822ada221ff56ab06c1b80983"
+   },
+   "limits": [],
+   "missing": [
+    {
+     "field": "edition",
+     "reason": "No edition was found in the German file; the English file says November 2012"
+    },
+    {
+     "field": "editionDate",
+     "reason": "See edition"
+    },
+    {
+     "field": "terms",
+     "reason": "No reuse terms were found"
+    },
+    {
+     "field": "limits",
+     "reason": "The text names polar compounds and polymer triglycerides as criteria; no numeric limit was found in the text that could be extracted"
+    }
+   ]
+  },
+  {
+   "id": "de-dgf-frying-en",
+   "topic": "frying-oil",
+   "jurisdiction": "DE",
+   "publisher": "Deutsche Gesellschaft für Fettwissenschaft e.V. (DGF)",
+   "publisherKind": "learned-society",
+   "title": "Optimum deep-frying, recommendations by the DGF",
+   "officialUrl": "https://dgfett.de/wp-content/uploads/2025/03/optimum_frying.pdf",
+   "copyUrl": null,
+   "edition": "Updated: November 2012",
+   "editionDate": "2012-11",
+   "legalForce": "society-recommendation",
+   "terms": {
+    "status": "unconfirmed",
+    "name": "No terms page was read",
+    "url": null
+   },
+   "storage": "metadata-only",
+   "fetch": {
+    "url": "https://dgfett.de/wp-content/uploads/2025/03/optimum_frying.pdf",
+    "fetchedOn": "2026-12-25",
+    "httpStatus": 200,
+    "finalUrl": "https://dgfett.de/wp-content/uploads/2025/03/optimum_frying.pdf",
+    "contentType": "application/pdf",
+    "bytes": 1076414,
+    "sha256": "76080ab21f0b1ff61aa8efd4085c568f014dddbae649609fb013e2e97bea2b9d"
+   },
+   "limits": [],
+   "missing": [
+    {
+     "field": "terms",
+     "reason": "No reuse terms were found"
+    },
+    {
+     "field": "limits",
+     "reason": "The text names polar compounds and polymer triglycerides as criteria; no numeric limit was found in the text that could be extracted"
+    }
+   ]
+  },
+  {
+   "id": "de-by-lgl-frying",
+   "topic": "frying-oil",
+   "jurisdiction": "DE",
+   "publisher": "Bayerisches Landesamt für Gesundheit und Lebensmittelsicherheit (LGL)",
+   "publisherKind": "authority",
+   "title": "Qualität von Frittierfett",
+   "officialUrl": "https://www.lgl.bayern.de/lebensmittel/warengruppen/wc_13_fette_oele/et_qualitaet_frittierfett.htm",
+   "copyUrl": null,
+   "edition": null,
+   "editionDate": null,
+   "legalForce": "official-guidance",
+   "terms": {
+    "status": "unconfirmed",
+    "name": "No terms page was read",
+    "url": null
+   },
+   "storage": "metadata-only",
+   "fetch": {
+    "url": "https://www.lgl.bayern.de/lebensmittel/warengruppen/wc_13_fette_oele/et_qualitaet_frittierfett.htm",
+    "fetchedOn": "2026-12-25",
+    "httpStatus": 200,
+    "finalUrl": "https://www.lgl.bayern.de/lebensmittel/warengruppen/wc_13_fette_oele/et_qualitaet_frittierfett.htm",
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 140104,
+    "sha256": "51ef5153a9baeed7dfde15d9bd818e36ae3ab38cbf752cb785f0fe7ce24f3ae0"
+   },
+   "limits": [],
+   "missing": [
+    {
+     "field": "edition",
+     "reason": "A web page without an edition"
+    },
+    {
+     "field": "editionDate",
+     "reason": "No date was found on the page"
+    },
+    {
+     "field": "terms",
+     "reason": "No reuse terms were found"
+    },
+    {
+     "field": "limits",
+     "reason": "The text names polar compounds and polymer triglycerides as criteria; no numeric limit was found in the text that could be extracted"
+    }
+   ]
+  },
+  {
+   "id": "it-circular-1-1991",
+   "topic": "frying-oil",
+   "jurisdiction": "IT",
+   "publisher": "Ministero della Sanità",
+   "publisherKind": "ministry",
+   "title": "Circolare n. 1 dell’11 gennaio 1991, oli e grassi impiegati per friggere alimenti",
+   "officialUrl": null,
+   "copyUrl": null,
+   "edition": null,
+   "editionDate": "1991-01-11",
+   "legalForce": "administrative-notice",
+   "terms": {
+    "status": "unconfirmed",
+    "name": "No terms page was read",
+    "url": null
+   },
+   "storage": "metadata-only",
+   "fetch": null,
+   "limits": [],
+   "missing": [
+    {
+     "field": "officialUrl",
+     "reason": "No copy on a site of the ministry was found"
+    },
+    {
+     "field": "officialText",
+     "reason": "Not read"
+    },
+    {
+     "field": "edition",
+     "reason": "Not read"
+    },
+    {
+     "field": "terms",
+     "reason": "Not read"
+    },
+    {
+     "field": "limits",
+     "reason": "News and court texts name a figure; it is not recorded because the circular was not read"
+    }
+   ]
+  },
+  {
+   "id": "nl-nvwa-frying",
+   "topic": "frying-oil",
+   "jurisdiction": "NL",
+   "publisher": "Nederlandse Voedsel- en Warenautoriteit (NVWA)",
+   "publisherKind": "authority",
+   "title": "Frituurvet",
+   "officialUrl": null,
+   "copyUrl": null,
+   "edition": null,
+   "editionDate": null,
+   "legalForce": "unknown",
+   "terms": {
+    "status": "unconfirmed",
+    "name": "No terms page was read",
+    "url": null
+   },
+   "storage": "metadata-only",
+   "fetch": null,
+   "limits": [],
+   "missing": [
+    {
+     "field": "officialUrl",
+     "reason": "No current page was found; https://www.nvwa.nl/onderwerpen/frituurvet was tried on 2026-12-25 and answers 404"
+    },
+    {
+     "field": "edition",
+     "reason": "Not read"
+    },
+    {
+     "field": "editionDate",
+     "reason": "Not read"
+    },
+    {
+     "field": "terms",
+     "reason": "Not read"
+    },
+    {
+     "field": "limits",
+     "reason": "Not read"
+    }
+   ]
+  },
+  {
+   "id": "eu-852-2004",
+   "topic": "frying-oil",
+   "jurisdiction": "EU",
+   "publisher": "European Union (EUR-Lex)",
+   "publisherKind": "legislator",
+   "title": "Regulation (EC) No 852/2004 on the hygiene of foodstuffs",
+   "officialUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32004R0852",
+   "copyUrl": null,
+   "edition": "Original act",
+   "editionDate": "2004-04-29",
+   "legalForce": "law",
+   "terms": {
+    "status": "confirmed",
+    "name": "EUR-Lex reuse policy (Decision 2011/833/EU), commercial and non-commercial reuse",
+    "url": "https://eur-lex.europa.eu/content/legal-notice/legal-notice.html"
+   },
+   "storage": "metadata-only",
+   "fetch": {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32004R0852",
+    "fetchedOn": "2026-12-25",
+    "httpStatus": 200,
+    "finalUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32004R0852",
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 479829,
+    "sha256": "f4eb12799a98f94cd278f3c1135cb29ef825a4fd3e773cf97982ae151636f82c"
+   },
+   "limits": [],
+   "missing": [
+    {
+     "field": "currency",
+     "reason": "The original act was fetched, not the consolidated version"
+    },
+    {
+     "field": "limits",
+     "reason": "No limit for frying oil was looked for or recorded"
+    }
+   ]
+  },
+  {
+   "id": "eu-2017-2158",
+   "topic": "frying-oil",
+   "jurisdiction": "EU",
+   "publisher": "European Union (EUR-Lex)",
+   "publisherKind": "legislator",
+   "title": "Commission Regulation (EU) 2017/2158, acrylamide mitigation and benchmark levels",
+   "officialUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32017R2158",
+   "copyUrl": null,
+   "edition": "Original act",
+   "editionDate": "2017-11-20",
+   "legalForce": "law",
+   "terms": {
+    "status": "confirmed",
+    "name": "EUR-Lex reuse policy (Decision 2011/833/EU), commercial and non-commercial reuse",
+    "url": "https://eur-lex.europa.eu/content/legal-notice/legal-notice.html"
+   },
+   "storage": "metadata-only",
+   "fetch": {
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32017R2158",
+    "fetchedOn": "2026-12-25",
+    "httpStatus": 200,
+    "finalUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32017R2158",
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 466499,
+    "sha256": "c9a2437a9236930743cddf1fff965886c9404a76604ece4afc84d6ca5b2344dc"
+   },
+   "limits": [],
+   "missing": [
+    {
+     "field": "currency",
+     "reason": "The original act was fetched, not the consolidated version"
+    },
+    {
+     "field": "limits",
+     "reason": "It sets frying conditions against acrylamide, not limits for polar compounds or acid value"
+    }
+   ]
+  },
+  {
+   "id": "efsa-acrylamide-2015",
+   "topic": "frying-oil",
+   "jurisdiction": "EU",
+   "publisher": "European Food Safety Authority (EFSA)",
+   "publisherKind": "authority",
+   "title": "Scientific Opinion on acrylamide in food (EFSA Journal 2015;13(6):4104)",
+   "officialUrl": "https://www.efsa.europa.eu/en/efsajournal/pub/4104",
+   "copyUrl": null,
+   "edition": "EFSA Journal 2015;13(6):4104",
+   "editionDate": "2015",
+   "legalForce": "expert-report",
+   "terms": {
+    "status": "unconfirmed",
+    "name": "No terms page was read",
+    "url": null
+   },
+   "storage": "metadata-only",
+   "fetch": {
+    "url": "https://www.efsa.europa.eu/en/efsajournal/pub/4104",
+    "fetchedOn": "2026-12-25",
+    "httpStatus": 403,
+    "finalUrl": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2015.4104",
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 5403,
+    "sha256": null
+   },
+   "limits": [],
+   "missing": [
+    {
+     "field": "officialText",
+     "reason": "The page forwards to the journal, which answers 403 to a script"
+    },
+    {
+     "field": "terms",
+     "reason": "Not read"
+    },
+    {
+     "field": "limits",
+     "reason": "Not read"
+    }
+   ]
+  },
+  {
+   "id": "codex-cxs-210",
+   "topic": "frying-oil",
+   "jurisdiction": "INT",
+   "publisher": "Codex Alimentarius Commission (FAO/WHO)",
+   "publisherKind": "intergovernmental",
+   "title": "Standard for Named Vegetable Oils (CXS 210-1999)",
+   "officialUrl": "https://codex.fao.org/codex-texts/find-a-codex-text",
+   "copyUrl": null,
+   "edition": null,
+   "editionDate": null,
+   "legalForce": "codex-standard",
+   "terms": {
+    "status": "restricted",
+    "name": "Copying for study, research, teaching and non-commercial products only, FAO acknowledged",
+    "url": "https://www.fao.org/contact-us/terms/en/"
+   },
+   "storage": "metadata-only",
+   "fetch": {
+    "url": "https://codex.fao.org/codex-texts/find-a-codex-text",
+    "fetchedOn": "2026-12-25",
+    "httpStatus": 200,
+    "finalUrl": "https://codex.fao.org/codex-texts/find-a-codex-text",
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 80432,
+    "sha256": "889a76d996379ac681be6d0cb1f743f8f2aec944eb43e3025b46c647ed9dba8b"
+   },
+   "limits": [],
+   "missing": [
+    {
+     "field": "officialText",
+     "reason": "The fetched address is the search page. The PDF is behind a login page for a script"
+    },
+    {
+     "field": "edition",
+     "reason": "The standard was not read"
+    },
+    {
+     "field": "editionDate",
+     "reason": "The standard was not read"
+    },
+    {
+     "field": "limits",
+     "reason": "Not read, so nothing is said about a limit for used frying oil"
+    }
+   ]
+  },
+  {
+   "id": "codex-cxs-19",
+   "topic": "frying-oil",
+   "jurisdiction": "INT",
+   "publisher": "Codex Alimentarius Commission (FAO/WHO)",
+   "publisherKind": "intergovernmental",
+   "title": "Standard for Edible Fats and Oils not Covered by Individual Standards (CXS 19-1981)",
+   "officialUrl": "https://codex.fao.org/codex-texts/find-a-codex-text",
+   "copyUrl": null,
+   "edition": null,
+   "editionDate": null,
+   "legalForce": "codex-standard",
+   "terms": {
+    "status": "restricted",
+    "name": "Copying for study, research, teaching and non-commercial products only, FAO acknowledged",
+    "url": "https://www.fao.org/contact-us/terms/en/"
+   },
+   "storage": "metadata-only",
+   "fetch": {
+    "url": "https://codex.fao.org/codex-texts/find-a-codex-text",
+    "fetchedOn": "2026-12-25",
+    "httpStatus": 200,
+    "finalUrl": "https://codex.fao.org/codex-texts/find-a-codex-text",
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 80432,
+    "sha256": "889a76d996379ac681be6d0cb1f743f8f2aec944eb43e3025b46c647ed9dba8b"
+   },
+   "limits": [],
+   "missing": [
+    {
+     "field": "officialText",
+     "reason": "The fetched address is the search page. The PDF is behind a login page for a script"
+    },
+    {
+     "field": "edition",
+     "reason": "The standard was not read"
+    },
+    {
+     "field": "editionDate",
+     "reason": "The standard was not read"
+    },
+    {
+     "field": "limits",
+     "reason": "Not read, so nothing is said about a limit for used frying oil"
+    }
+   ]
+  },
+  {
+   "id": "jp-jsge-fd-2021",
+   "topic": "clinical-guideline",
+   "jurisdiction": "JP",
+   "publisher": "日本消化器病学会",
+   "publisherKind": "learned-society",
+   "title": "機能性消化管疾患診療ガイドライン2021 機能性ディスペプシア（FD）改訂第2版",
+   "officialUrl": "https://www.jsge.or.jp/committees/guideline/guideline/pdf/fd2021r_.pdf",
+   "copyUrl": null,
+   "edition": "改訂第2版",
+   "editionDate": "2021-04-30",
+   "legalForce": "clinical-guideline",
+   "terms": {
+    "status": "restricted",
+    "name": "Reprinting needs prior permission (転載申請)",
+    "url": "https://www.jsge.or.jp/committees/guideline/guideline/"
+   },
+   "storage": "metadata-only",
+   "fetch": {
+    "url": "https://www.jsge.or.jp/committees/guideline/guideline/pdf/fd2021r_.pdf",
+    "fetchedOn": "2026-12-25",
+    "httpStatus": 200,
+    "finalUrl": "https://www.jsge.or.jp/committees/guideline/guideline/pdf/fd2021r_.pdf",
+    "contentType": "application/pdf",
+    "bytes": 3019314,
+    "sha256": "ce130009bcd7eeef2ebd2cb1965922fac9bd499a47d7c4550fea6aaf1f63f058"
+   },
+   "limits": [],
+   "missing": []
+  },
+  {
+   "id": "jp-jsge-gerd-2026",
+   "topic": "clinical-guideline",
+   "jurisdiction": "JP",
+   "publisher": "日本消化器病学会",
+   "publisherKind": "learned-society",
+   "title": "胃食道逆流症（GERD）診療ガイドライン2026（改訂第4版）",
+   "officialUrl": "https://www.jsge.or.jp/committees/guideline/guideline/gerd.html",
+   "copyUrl": null,
+   "edition": "改訂第4版",
+   "editionDate": null,
+   "legalForce": "clinical-guideline",
+   "terms": {
+    "status": "restricted",
+    "name": "Reprinting needs prior permission (転載申請)",
+    "url": "https://www.jsge.or.jp/committees/guideline/guideline/"
+   },
+   "storage": "metadata-only",
+   "fetch": {
+    "url": "https://www.jsge.or.jp/committees/guideline/guideline/gerd.html",
+    "fetchedOn": "2026-12-25",
+    "httpStatus": 200,
+    "finalUrl": "https://www.jsge.or.jp/committees/guideline/guideline/gerd.html",
+    "contentType": "text/html",
+    "bytes": 5170,
+    "sha256": "67c590f84a5d04de763ca710fa409ba0de74138dd1a6ad260cf4ec23e423de9e"
+   },
+   "limits": [],
+   "missing": [
+    {
+     "field": "editionDate",
+     "reason": "The page gives the year 2026 only"
+    },
+    {
+     "field": "officialText",
+     "reason": "The text is open to members only; others buy the book. The fetched page is the announcement"
+    }
+   ]
+  },
+  {
+   "id": "jp-jshr-hp-2024",
+   "topic": "clinical-guideline",
+   "jurisdiction": "JP",
+   "publisher": "日本ヘリコバクター学会",
+   "publisherKind": "learned-society",
+   "title": "H. pylori感染の診断と治療のガイドライン2024改訂版",
+   "officialUrl": "https://www.jshr.jp/medical/guideline/",
+   "copyUrl": null,
+   "edition": "2024改訂版",
+   "editionDate": "2024-10-28",
+   "legalForce": "clinical-guideline",
+   "terms": {
+    "status": "restricted",
+    "name": "無断転載を禁じます; reprinting needs written permission",
+    "url": "https://www.jshr.jp/medical/journal/reprint.html"
+   },
+   "storage": "metadata-only",
+   "fetch": {
+    "url": "https://www.jshr.jp/medical/guideline/",
+    "fetchedOn": "2026-12-25",
+    "httpStatus": 200,
+    "finalUrl": "https://www.jshr.jp/medical/guideline/",
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 22291,
+    "sha256": "92258f91fa7352ea806c8413ca9d2e86a8d75346a709bc5bfebbbbed5ace6fd0"
+   },
+   "limits": [],
+   "missing": [
+    {
+     "field": "officialText",
+     "reason": "Sold as a book by 先端医学社; the fetched page is the announcement"
+    }
+   ]
+  },
+  {
+   "id": "jp-jshr-hp-2016",
+   "topic": "clinical-guideline",
+   "jurisdiction": "JP",
+   "publisher": "日本ヘリコバクター学会",
+   "publisherKind": "learned-society",
+   "title": "H. pylori感染の診断と治療のガイドライン2016改訂版",
+   "officialUrl": "https://www.jshr.jp/medical/journal/file/guideline2016.pdf",
+   "copyUrl": null,
+   "edition": "2016改訂版（2024改訂版より前の版）",
+   "editionDate": "2016-08-01",
+   "legalForce": "clinical-guideline",
+   "terms": {
+    "status": "restricted",
+    "name": "無断転載を禁じます; reprinting needs written permission",
+    "url": "https://www.jshr.jp/medical/journal/reprint.html"
+   },
+   "storage": "metadata-only",
+   "fetch": {
+    "url": "https://www.jshr.jp/medical/journal/file/guideline2016.pdf",
+    "fetchedOn": "2026-12-25",
+    "httpStatus": 200,
+    "finalUrl": "https://www.jshr.jp/medical/journal/file/guideline2016.pdf",
+    "contentType": "application/pdf",
+    "bytes": 2439273,
+    "sha256": "bcaf68cda76af99e7257bfce28ac09f1900e7dc520800390856af3e5d166f54f"
+   },
+   "limits": [],
+   "missing": []
+  }
+ ]
+}

@@ -36,6 +36,18 @@ No automated advice can dispatch a robot action the governor refuses, issue
 a hygiene certification outside its verified inspection scope, or publish
 an incident report without governor approval and audit evidence.
 
+## Public primary sources on food
+
+`food-sources/inventory.json` lists official sources on hygiene (HACCP), nutrition, food
+labelling, frying oil and clinical guidelines: publisher, address, edition, terms of use, HTTP
+result, sha256, and a reason for every gap. It holds metadata only, never the text.
+Limits for frying oil are kept per country, use and unit; no common threshold follows from them.
+
+```text
+node food-sources/check.mts                 # check the list and count it, no network
+node food-sources/refresh.mts 2026-12-25    # fetch again and record the hashes, with the date of the run
+```
+
 ## Capability layer
 
 Resolves via [`kotoba-lang/industry`](https://github.com/kotoba-lang/industry)
