@@ -15,6 +15,16 @@
           "timeoutSec": 900
         }
       ]
+    },
+    {
+      "id": "food-sources",
+      "install": [],
+      "steps": [
+        {
+          "id": "food-sources-check",
+          "run": "node food-sources/check.mts && node --test food-sources/check.test.mts"
+        }
+      ]
     }
   ]
 }
